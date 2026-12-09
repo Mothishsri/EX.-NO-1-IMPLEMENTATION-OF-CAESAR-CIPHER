@@ -16,6 +16,7 @@ STEP-4: Else subtract the key from the plain text.
 STEP-5: Display the cipher text obtained above.
 
 ## PROGRAM:
+***
 printf("Enter Plain Text: ");
 scanf("%s", text);
 
@@ -35,7 +36,8 @@ for(i = 0; text[i] != '\0'; i++)
 
 printf("Cipher Text: %s", text);
 
-return 0;
+return 0
+***
 
 
 ## OUTPUT:
