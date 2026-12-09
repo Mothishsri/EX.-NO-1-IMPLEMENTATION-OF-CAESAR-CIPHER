@@ -16,8 +16,31 @@ STEP-4: Else subtract the key from the plain text.
 STEP-5: Display the cipher text obtained above.
 
 ## PROGRAM:
+printf("Enter Plain Text: ");
+scanf("%s", text);
+
+printf("Enter Key: ");
+scanf("%d", &key);
+
+key = key % 26;
+
+for(i = 0; text[i] != '\0'; i++)
+{
+    if(text[i] >= 'A' && text[i] <= 'Z')
+        text[i] = (text[i] - 'A' + key + 26) % 26 + 'A';
+
+    else if(text[i] >= 'a' && text[i] <= 'z')
+        text[i] = (text[i] - 'a' + key + 26) % 26 + 'a';
+}
+
+printf("Cipher Text: %s", text);
+
+return 0;
+
 
 ## OUTPUT:
+<img width="1528" height="993" alt="WhatsApp Image 2026-10-28 at 2 52 04 PM" src="https://github.com/user-attachments/assets/878aa3ed-3403-456e-85fe-433743839fd4" />
+
 
 ## RESULT :
  Thus the implementation of ceasar cipher had been executed successfully.
